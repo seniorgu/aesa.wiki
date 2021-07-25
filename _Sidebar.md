@@ -1,1 +1,1 @@
-[open group] (http://www.opengroup.com)
+[open group](http://www.opengroup.com)

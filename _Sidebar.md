@@ -1,1 +1,1 @@
-sidebar 1
+[my link 1](http://www.microsoft.com)

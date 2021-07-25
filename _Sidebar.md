@@ -1,2 +1,2 @@
-### ## Enterprise Architecture
+### Enterprise Architecture
 * [open group](http://www.opengroup.org)

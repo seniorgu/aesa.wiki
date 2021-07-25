@@ -1,1 +1,1 @@
-[sd] https://github.com/seniorgu/shanghaidialect
+[open group] (http://www.opengroup.com)

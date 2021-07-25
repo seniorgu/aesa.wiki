@@ -1,1 +1,1 @@
-[my link 1](http://www.microsoft.com)
+[my link 1](https://github.com/seniorgu/shanghaidialect)

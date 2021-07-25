@@ -1,1 +1,1 @@
-[my link 1](https://github.com/seniorgu/shanghaidialect)
+[sd] https://github.com/seniorgu/shanghaidialect
